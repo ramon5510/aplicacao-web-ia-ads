@@ -1,0 +1,65 @@
+# ========================
+# 🔐 Arquivos de Segredo
+# ========================
+*.env
+google_ads_config.env
+
+# ========================
+# 🐍 Python
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+
+# ========================
+# 🤖 Modelos de IA
+# ========================
+*.pkl
+*.joblib
+*.keras
+*.h5
+*.pth
+*.ckpt
+
+# ========================
+# 📊 Saídas e relatórios
+# ========================
+reports/
+exports/
+*.csv
+*.json
+*.txt
+*.log
+
+# ========================
+# ⚙️ Treinamento & Tuning
+# ========================
+keras_tuner_dir/
+training_history.png
+predictions_vs_actual.png
+residuals_distribution.png
+roi_distribution.png
+
+# ========================
+# 🌐 Web (Flask/Django/Node)
+# ========================
+*.sqlite3
+*.db
+*.db-journal
+node_modules/
+staticfiles/
+dist/
+build/
+
+# ========================
+# 🗂️ Arquivos compactados
+# ========================
+*.zip
+*.rar
+*.tar
+*.gz
+
